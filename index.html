@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Sister</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: url('https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+      background-color: rgba(255, 255, 255, 0.85);
+      background-blend-mode: overlay;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+    .container {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 2rem;
+      margin: 1rem;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 600px;
+      animation: fadeIn 2s ease-in-out;
+    }
+    h1 {
+      font-size: 2.5rem;
+      color: #d6336c;
+    }
+    p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+    .footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #555;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Hide the audio iframe completely */
+    iframe.hidden-audio {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Dear Sister ❤️</h1>
+    <p>
+      On this Raksha Bandhan, I wanted to give you something more than just a gift —
+      I wanted to remind you how much you mean to me.
+    </p>
+    <p>
+      From childhood fights to endless laughs, you've been my partner-in-crime,
+      my best friend, and my biggest support.
+    </p>
+    <p>
+      This little webpage is my way of saying: I love you, I'm proud of you,
+      and I’ll always have your back.
+    </p>
+    <p>
+      Happy Raksha Bandhan, Sis 💖
+    </p>
+    <div class="footer">
+      – Your annoying (but awesome) sibling 😄
+    </div>
+  </div>
+
+  <!-- Fully hidden YouTube Embed for Music -->
+  <iframe class="hidden-audio"
+    src="https://www.youtube.com/embed/4RBIwnM0ulk?autoplay=1&loop=1&playlist=4RBIwnM0ulk"
+    allow="autoplay">
+  </iframe>
+</body>
+</html>
